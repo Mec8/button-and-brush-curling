@@ -1,3 +1,11 @@
+// Button & Brush — a complete top-down curling game in the browser (make.fun best-curling-game).
+// Red vs blue, 8 stones an end, sweeping, late curl, free-guard zone, hog-line removal, hammer,
+// blank ends and extra ends; AI opponent (draw/guard/raise/takeout) at 3 difficulties, 2P hotseat,
+// WebAudio sound, ice particles, touch controls, 4/6/8/10-end matches. Game code lives in game/src/
+// (physics, rules, ai, render, audio, main); this file only hands it in via buildDossier below.
+const GAME_TITLE = 'Button & Brush';
+console.log(`Packing ${GAME_TITLE} for make.fun…`);
+//
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
